@@ -1,1 +1,1 @@
-# acid-db-updates
+# acidra-db-updates
