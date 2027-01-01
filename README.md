@@ -1,1 +1,1 @@
-# acidra-db-updates
+# zvezdex-db-updates
